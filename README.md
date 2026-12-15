@@ -1,11 +1,12 @@
 <p align="center">
 <a href="https://thatkev.com/">
   <picture>
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/orbit-dark.png">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-light.png">
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-dark.gif">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/orbit-light.gif">
-      <img src="./assets/orbit-light.gif" width="100%" alt="Orbit — an iridescent ring floating in a star field. Visit thatkev.com to spin it.">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit-still.svg">
+      <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="./assets/orbit-dark.avif">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/orbit-dark.webp">
+      <source type="image/avif" media="(prefers-color-scheme: light)" srcset="./assets/orbit-light.avif">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/orbit-light.webp">
+      <img src="./assets/orbit-light.webp" width="100%" alt="Orbit — an iridescent ring floating in a star field. Visit thatkev.com to spin it.">
     </picture>
 </a>
 </p>
