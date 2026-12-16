@@ -33,6 +33,10 @@
 </p>
 
 <p align="center">
+  I’m particularly interested in distributed systems, networking and the engineering challenges that come with scale. I also enjoy the occasional deep dive into graphics programming and interactive&nbsp;design.
+</p>
+
+<p align="center">
   <picture>
       <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wave-dark-still.svg">
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wave-light-still.svg">
@@ -40,6 +44,10 @@
       <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg">
       <img src="./assets/wave-light.svg" width="100%" alt="A tiny UFO lifts a glowing tile from the infinity grid and drops it farther along the row.">
     </picture>
+</p>
+
+<p align="center">
+  I’m always happy to discuss interesting projects, infrastructure challenges or ambitious&nbsp;ideas.
 </p>
 
 <p align="center">
