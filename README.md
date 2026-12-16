@@ -38,7 +38,7 @@
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wave-light-still.svg">
       <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg">
-      <img src="./assets/wave-light.svg" width="100%" alt="">
+      <img src="./assets/wave-light.svg" width="100%" alt="A tiny UFO lifts a glowing tile from the infinity grid and drops it farther along the row.">
     </picture>
 </p>
 
